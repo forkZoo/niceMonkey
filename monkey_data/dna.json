@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "66da5da5e6f88c05",
-  "mutation_count": 203,
+  "dna_hash": "e24cff04d5bd8794",
+  "mutation_count": 204,
   "birth_timestamp": 309100,
   "traits": {
     "body_color": {
@@ -11,9 +11,9 @@
       "gene_sequence": "91b18de0"
     },
     "face_expression": {
-      "value": "cosmic",
-      "rarity": "legendary",
-      "gene_sequence": "5ec4987e"
+      "value": "zen",
+      "rarity": "rare",
+      "gene_sequence": "61895282"
     },
     "accessory": {
       "value": "golden_crown",
@@ -36,5 +36,5 @@
       "gene_sequence": "db06738c"
     }
   },
-  "rarity_score": 48.333333333333336
+  "rarity_score": 40.0
 }

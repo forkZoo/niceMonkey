@@ -1,9 +1,9 @@
 {
-  "dna_hash": "66da5da5e6f88c05",
+  "dna_hash": "e24cff04d5bd8794",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 203,
-  "rarity_score": 48.333333333333336,
+  "mutation_count": 204,
+  "rarity_score": 40.0,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -11,8 +11,8 @@
       "rarity": "rare"
     },
     "face_expression": {
-      "value": "cosmic",
-      "rarity": "legendary"
+      "value": "zen",
+      "rarity": "rare"
     },
     "accessory": {
       "value": "golden_crown",
@@ -31,5 +31,5 @@
       "rarity": "uncommon"
     }
   },
-  "last_updated": "2026-12-01T15:43:44.105396"
+  "last_updated": "2026-12-02T21:16:45.708952"
 }
