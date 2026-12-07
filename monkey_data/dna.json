@@ -1,14 +1,14 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "98c83d8e7fcb1f7f",
-  "mutation_count": 206,
+  "dna_hash": "fda40c7d10eeb168",
+  "mutation_count": 207,
   "birth_timestamp": 309100,
   "traits": {
     "body_color": {
-      "value": "blue",
-      "rarity": "rare",
-      "gene_sequence": "91b18de0"
+      "value": "rainbow",
+      "rarity": "legendary",
+      "gene_sequence": "c112b52e"
     },
     "face_expression": {
       "value": "zen",
@@ -36,5 +36,5 @@
       "gene_sequence": "db06738c"
     }
   },
-  "rarity_score": 40.0
+  "rarity_score": 48.333333333333336
 }
