@@ -1,9 +1,9 @@
 {
-  "dna_hash": "53c099c5a8f77d6d",
+  "dna_hash": "636f086fbb6de190",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 212,
-  "rarity_score": 33.33333333333333,
+  "mutation_count": 213,
+  "rarity_score": 25.0,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -15,8 +15,8 @@
       "rarity": "uncommon"
     },
     "accessory": {
-      "value": "jetpack",
-      "rarity": "legendary"
+      "value": "wizard_hat",
+      "rarity": "rare"
     },
     "pattern": {
       "value": "stripes",
@@ -31,5 +31,5 @@
       "rarity": "common"
     }
   },
-  "last_updated": "2026-12-17T05:33:46.011087"
+  "last_updated": "2026-12-18T04:58:01.951982"
 }
