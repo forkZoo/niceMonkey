@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "c74556001d90d58b",
-  "mutation_count": 223,
+  "dna_hash": "d5fb38ccad9325cf",
+  "mutation_count": 224,
   "birth_timestamp": 309100,
   "traits": {
     "body_color": {
@@ -16,9 +16,9 @@
       "gene_sequence": "d6a9b234"
     },
     "accessory": {
-      "value": "wings",
+      "value": "golden_crown",
       "rarity": "legendary",
-      "gene_sequence": "b6b9711d"
+      "gene_sequence": "c600024c"
     },
     "pattern": {
       "value": "spots",
